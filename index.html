@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gifted Press · Open</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        /* Logo container */
+        .logo {
+            margin-bottom: 2rem;
+        }
+
+        /* Individual lines */
+        .line {
+            display: block;
+            line-height: 1.1;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            color: white;
+            opacity: 0;
+            animation: fadePopIn 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards;
+        }
+
+        /* Specific styles for each line */
+        .line-the {
+            font-size: clamp(3rem, 15vw, 7rem);
+            animation-delay: 0.2s;
+        }
+
+        .line-gifted {
+            font-size: clamp(3.5rem, 18vw, 8.5rem);
+            color: #D4AF37; /* Gold */
+            animation-delay: 0.6s;
+        }
+
+        .line-press {
+            font-size: clamp(3rem, 15vw, 7rem);
+            animation-delay: 1.0s;
+        }
+
+        .line-agency {
+            font-size: clamp(1rem, 4vw, 1.8rem);
+            font-weight: 400;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            color: #aaa;
+            margin-top: 0.5rem;
+            animation-delay: 1.4s;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            padding-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        /* Tagline (appears after logo) */
+        .tagline {
+            color: #D4AF37;
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            font-weight: 300;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-top: 2rem;
+            opacity: 0;
+            animation: fadeIn 1s ease-in 2.0s forwards;
+        }
+
+        /* Subtext (website link / small print) */
+        .sub {
+            color: #666;
+            font-size: clamp(0.9rem, 3vw, 1.1rem);
+            margin-top: 2.5rem;
+            opacity: 0;
+            animation: fadeIn 1s ease-in 2.8s forwards;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+        }
+
+        .sub a {
+            color: #D4AF37;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .sub a:hover {
+            border-bottom-color: #D4AF37;
+        }
+
+        /* Animations */
+        @keyframes fadePopIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.9) translateY(10px);
+            }
+            70% {
+                transform: scale(1.02) translateY(0);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Mobile refinement */
+        @media (max-width: 600px) {
+            .line-agency {
+                letter-spacing: 0.2em;
+            }
+        }
+
+        /* Optional soft glow behind gold text */
+        .line-gifted {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <span class="line line-the">THE</span>
+            <span class="line line-gifted">GIFTED</span>
+            <span class="line line-press">PRESS</span>
+            <span class="line line-agency">CREATIVE AGENCY</span>
+        </div>
+
+        <div class="tagline">✦ WE'RE OPEN FOR BUSINESS ✦</div>
+
+        <div class="sub">
+            <a href="#">VIEW WORK</a> · <a href="#">CONTACT</a> · <a href="#">INSTAGRAM</a>
+        </div>
+    </div>
+</body>
+</html>
